@@ -148,7 +148,7 @@ MIT — feel free to fork, star, and use in your portfolio.
 Hey, I’m Kunal Jawalkar — a Data Analyst & PF trainer.
 I teach data usage into simple, practical way that actually helps you understand in day to day and PF trainer.
 
-💼 LinkedIn: [Kunal Jawalkar]([https://www.linkedin.com/in/amlanmohanty1/](https://www.linkedin.com/in/kunal-jawalkar-161686150))
+💼 LinkedIn: [Kunal Jawalkar](https://www.linkedin.com/in/kunal-jawalkar-161686150)
 - Let’s connect all professionally and grow your data career
 
 

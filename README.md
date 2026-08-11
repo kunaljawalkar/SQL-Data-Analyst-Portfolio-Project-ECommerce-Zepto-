@@ -148,8 +148,8 @@ MIT — feel free to fork, star, and use in your portfolio.
 Hey, I’m Kunal Jawalkar — a Data Analyst & PF trainer.
 I teach data usage into simple, practical way that actually helps you understand in day to day and PF trainer.
 
-💼 LinkedIn: [Amlan Mohanty](https://www.linkedin.com/in/amlanmohanty1/)
-- Let’s connect professionally and grow your data career
+💼 LinkedIn: [Kunal Jawalkar]([https://www.linkedin.com/in/amlanmohanty1/](https://www.linkedin.com/in/kunal-jawalkar-161686150))
+- Let’s connect all professionally and grow your data career
 
 
 ## 💡 Thanks for checking out the project! Your support means a lot — feel free to star ⭐ this repo or share it with someone learning SQL.🚀

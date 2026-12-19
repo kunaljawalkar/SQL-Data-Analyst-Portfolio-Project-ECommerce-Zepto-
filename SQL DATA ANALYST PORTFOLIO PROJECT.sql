@@ -22,6 +22,7 @@ SELECT COUNT(*) FROM zepto;
 SELECT * FROM zepto
 LIMIT 10;
 
+
 --null values
 SELECT * FROM zepto
 WHERE name is NULL
